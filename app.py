@@ -118,7 +118,7 @@ QUESTIONS = [
     {"q": "Beyza'nın en sevdiği renk ne?", "options": ["siyah-kahverengi", "mor-pembe", "lacivert-beyaz", "sarı-yeşil"], "answer": "siyah-kahverengi"},
     {"q": "Beyza’nın en sevdiği yemek ne?", "options": ["pizza", "mantı", "karnıyarık", "iskender"], "answer": "karnıyarık"},
     {"q": "Beyza sinirlendiğinde ne yapar?", "options": ["dalga geçerek konuşur", "bağırır", "uyur", "ağlar"], "answer": "ağlar"},
-    {"q": "Beyza’nın doğum tarihi ne?", "options": ["04/04/2007", "14/14/2006", "24/04/2007", "14/05/2008"], "answer": "14/04/2007"},
+    {"q": "Beyza’nın doğum tarihi ne?", "options": ["04/04/2007", "14/04/2007", "24/04/2007", "14/05/2008"], "answer": "14/04/2007"},
     {"q": "Beyza’nın en sevdiği çiçek ne?", "options": ["beyaz gül", "papatya", "lale", "orkide"], "answer": "beyaz gül"},
     {"q": "Beyza’nın en sevdiği tatlı?", "options": ["kazandibi", "tiramisu", "baklava", "sütlaç"], "answer": "sütlaç"},
     {"q": "Beyza’nın en sevdiği içecek?", "options": ["kola", "buzlu kahve", "limonata", "red bull"], "answer": "red bull"},
